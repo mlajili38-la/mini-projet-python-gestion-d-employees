@@ -1,0 +1,14 @@
+2025-11-06 21:54:03 - Ajout - {'id': 12, 'nom': 'samir', 'prenom': 'ben rached', 'poste': 'directeur', 'salaire': 4500.0}
+2025-11-13 12:02:02 - Modification - {'avant': {'id': 4, 'nom': 'Trabelsi', 'prenom': 'Firas', 'poste': 'Analyste', 'salaire': 2800.0}, 'apres': {'id': 4, 'nom': 'Trabelsi', 'prenom': 'Firas', 'poste': 'Analyste', 'salaire': 2850.0}}
+2025-11-13 12:03:39 - Suppression - {'id': 2, 'nom': 'Ben Ali', 'prenom': 'Mohamed', 'poste': 'Designer', 'salaire': 2000.0}
+2025-11-20 12:06:03 - Ajout - {'id': 13, 'nom': 'rabie', 'prenom': 'youness', 'poste': 'directeur', 'salaire': 4000.0}
+2025-11-20 12:11:47 - Ajout - {'id': 18, 'nom': 'ameur', 'prenom': 'youssef', 'poste': 'developpeur', 'salaire': 17000.0}
+2025-11-20 12:12:09 - Suppression - {'id': 18, 'nom': 'ameur', 'prenom': 'youssef', 'poste': 'developpeur', 'salaire': 17000.0}
+2025-11-20 12:19:05 - Suppression - {'id': 5, 'nom': 'mohamed', 'prenom': 'lajili', 'poste': 'mecanicien', 'salaire': 4000.0}
+2025-11-20 12:46:15 - Ajout - {'id': 14, 'nom': 'labardi', 'prenom': 'ayoub', 'poste': 'developeur', 'salaire': 4000.0}
+2025-11-20 12:46:27 - Modification - {'avant': {'id': 14, 'nom': 'labardi', 'prenom': 'ayoub', 'poste': 'developeur', 'salaire': 4000.0}, 'apres': {'id': 14, 'nom': 'labardi', 'prenom': 'ayoub', 'poste': 'developeur', 'salaire': 4500.0}}
+2025-11-20 12:46:47 - Suppression - {'id': 14, 'nom': 'labardi', 'prenom': 'ayoub', 'poste': 'developeur', 'salaire': 4500.0}
+2025-11-20 12:55:49 - Ajout - {'id': 16, 'nom': 'Lajili', 'prenom': 'mohamed', 'poste': 'designer', 'salaire': 4000.0}
+2025-11-20 12:56:04 - Modification - {'avant': {'id': 16, 'nom': 'Lajili', 'prenom': 'mohamed', 'poste': 'designer', 'salaire': 4000.0}, 'apres': {'id': 16, 'nom': 'Lajili', 'prenom': 'mohamed', 'poste': 'designer', 'salaire': 4100.0}}
+2025-11-20 12:56:27 - Suppression - {'id': 16, 'nom': 'Lajili', 'prenom': 'mohamed', 'poste': 'designer', 'salaire': 4100.0}
+2025-11-20 13:01:03 - Modification - {'avant': {'id': 13, 'nom': 'rabie', 'prenom': 'youness', 'poste': 'directeur', 'salaire': 4000.0}, 'apres': {'id': 13, 'nom': 'rabie', 'prenom': 'youness', 'poste': 'directeur', 'salaire': 4100.0}}

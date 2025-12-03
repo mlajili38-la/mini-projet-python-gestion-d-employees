@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="1">
+    <file>im1.png</file>
+  </qresource>
+  <qresource/>
+</RCC>
